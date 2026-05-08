@@ -1,0 +1,65 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "E-Commerce Platform",
+      "description": "A full-stack online store with cart, checkout, and payment integration. Built with React and Node.js.",
+      "techStack": ["React", "Node.js", "MongoDB", "Stripe"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "imageUrl": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
+      "category": "Full Stack"
+    },
+    {
+      "id": "2",
+      "title": "AI Chat Assistant",
+      "description": "A conversational AI app powered by GPT-4 with real-time streaming responses and chat history.",
+      "techStack": ["Next.js", "OpenAI", "Tailwind", "Vercel"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80",
+      "category": "AI/ML"
+    },
+    {
+      "id": "3",
+      "title": "Weather Dashboard",
+      "description": "Real-time weather app with beautiful visualizations, 7-day forecasts and location-based data.",
+      "techStack": ["React", "D3.js", "OpenWeather API"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "imageUrl": "https://images.unsplash.com/photo-1504608524841-42584120d693?w=600&q=80",
+      "category": "Frontend"
+    },
+    {
+      "id": "4",
+      "title": "Task Manager Pro",
+      "description": "A Kanban-style project management tool with drag-and-drop, team collaboration and analytics.",
+      "techStack": ["Vue.js", "Firebase", "Pinia"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "imageUrl": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&q=80",
+      "category": "Full Stack"
+    },
+    {
+      "id": "5",
+      "title": "Crypto Portfolio Tracker",
+      "description": "Track your crypto investments in real time with price alerts, charts, and portfolio analytics.",
+      "techStack": ["React", "CoinGecko API", "Chart.js", "Redux"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "imageUrl": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&q=80",
+      "category": "Frontend"
+    },
+    {
+      "id": "6",
+      "title": "Social Media Analytics",
+      "description": "Dashboard for tracking social engagement metrics across platforms with exportable reports.",
+      "techStack": ["React", "Python", "FastAPI", "PostgreSQL"],
+      "techstack": ["React", "Python", "FastAPI", "PostgreSQL"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+      "category": "Full Stack"
+    }
+  ]
+}

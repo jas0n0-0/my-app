@@ -4,9 +4,14 @@
       "id": "1",
       "title": "E-Commerce Platform",
       "description": "A full-stack online store with cart, checkout, and payment integration. Built with React and Node.js.",
-      "techStack": ["React", "Node.js", "MongoDB", "Stripe"],
+      "techStack": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Stripe"
+      ],
       "githubUrl": "https://github.com",
-      "liveUrl": "https://example.com",
+      "liveUrl": "",
       "imageUrl": "https://images.pexels.com/photos/8938660/pexels-photo-8938660.jpeg",
       "category": "Full Stack"
     },
@@ -14,9 +19,14 @@
       "id": "2",
       "title": "AI Chat Assistant",
       "description": "A conversational AI app powered by GPT-4 with real-time streaming responses and chat history.",
-      "techStack": ["Next.js", "OpenAI", "Tailwind", "Vercel"],
+      "techStack": [
+        "Next.js",
+        "OpenAI",
+        "Tailwind",
+        "Vercel"
+      ],
       "githubUrl": "https://github.com",
-      "liveUrl": "https://example.com",
+      "liveUrl": "",
       "imageUrl": "https://content.pexels.com/aigc-bundle/images/1b5e0d6f-cbe3-4158-a73e-479865da04f9.jpg",
       "category": "AI/ML"
     },
@@ -24,12 +34,15 @@
       "id": "3",
       "title": "Weather Dashboard",
       "description": "Real-time weather app with beautiful visualizations, 7-day forecasts and location-based data.",
-      "techStack": ["React", "D3.js", "OpenWeather API"],
+      "techStack": [
+        "React",
+        "D3.js",
+        "OpenWeather API"
+      ],
       "githubUrl": "https://github.com",
-      "liveUrl": "https://example.com",
+      "liveUrl": "",
       "imageUrl": "https://images.pexels.com/photos/13021192/pexels-photo-13021192.png",
       "category": "Frontend"
     }
-    
   ]
 }

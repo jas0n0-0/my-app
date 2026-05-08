@@ -1,6 +1,6 @@
 import "./SearchBar.css";
 
-export default function SearchBar({ value, onChange, resultCount }) {
+function SearchBar({ value, onChange, resultCount }) {
   return (
     <div className="search-wrap">
       <div className="search-input-group">
@@ -29,3 +29,5 @@ export default function SearchBar({ value, onChange, resultCount }) {
     </div>
   );
 }
+
+export default SearchBar;

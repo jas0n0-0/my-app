@@ -4,7 +4,7 @@ import { getProjectById, deleteProject } from "../services/projectsApi";
 import { useAuth } from "../context/AuthContext";
 import "./ProjectDetail.css";
 
-export default function ProjectDetail() {
+function ProjectDetail() {
   const { id } = useParams();
   const navigate = useNavigate();
   const { user } = useAuth();
@@ -104,3 +104,5 @@ export default function ProjectDetail() {
     </main>
   );
 }
+
+export default ProjectDetail;

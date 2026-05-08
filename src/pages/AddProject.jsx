@@ -14,8 +14,7 @@ const EMPTY_FORM = {
   liveUrl: "",
   imageUrl: "",
 };
-
-export default function AddProject() {
+function AddProject() {
   const navigate = useNavigate();
   const [form, setForm] = useState(EMPTY_FORM);
   const [submitting, setSubmitting] = useState(false);
@@ -200,3 +199,5 @@ export default function AddProject() {
     </main>
   );
 }
+
+export default AddProject;

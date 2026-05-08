@@ -2,7 +2,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import "./Navbar.css";
 
-export default function Navbar() {
+function Navbar() {
   const { user, login, logout } = useAuth();
   const navigate = useNavigate();
 
@@ -47,3 +47,5 @@ export default function Navbar() {
     </nav>
   );
 }
+
+export default Navbar;

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import "./ProjectCard.css";
 
-export default function ProjectCard({ project }) {
+function ProjectCard({ project }) {
   const { id, title, description, techStack = [], imageUrl, category, liveUrl, githubUrl } = project;
 
   return (
@@ -47,3 +47,5 @@ export default function ProjectCard({ project }) {
     </article>
   );
 }
+
+export default ProjectCard;

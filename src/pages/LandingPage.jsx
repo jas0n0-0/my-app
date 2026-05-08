@@ -6,7 +6,7 @@ import "./LandingPage.css";
 
 const CATEGORIES = ["All", "Full Stack", "Frontend", "AI/ML", "Mobile", "Other"];
 
-export default function LandingPage() {
+function LandingPage() {
   const [projects, setProjects] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
@@ -129,3 +129,5 @@ export default function LandingPage() {
     </main>
   );
 }
+
+export default LandingPage;

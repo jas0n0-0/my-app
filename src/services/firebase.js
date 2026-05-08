@@ -1,4 +1,4 @@
-// src/services/firebase.js
+
 import { initializeApp } from "firebase/app";
 import {
   getAuth,
@@ -8,8 +8,6 @@ import {
   onAuthStateChanged,
 } from "firebase/auth";
 
-// 🔐 Replace these with your actual Firebase project config
-// Get them from: https://console.firebase.google.com → Project Settings → Your Apps
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,

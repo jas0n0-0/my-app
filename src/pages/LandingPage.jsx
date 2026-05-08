@@ -1,4 +1,3 @@
-// src/pages/LandingPage.jsx
 import { useState, useEffect, useMemo } from "react";
 import { getProjects } from "../services/projectsApi";
 import ProjectCard from "../components/ProjectCard";
@@ -46,7 +45,6 @@ export default function LandingPage() {
 
   return (
     <main className="landing">
-      {/* Hero */}
       <section className="hero">
         <div className="hero-bg" aria-hidden="true">
           <div className="hero-orb orb-1" />
@@ -66,7 +64,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Category filter */}
       <section className="filter-section">
         <div className="container">
           <div className="category-tabs">
@@ -83,7 +80,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Projects Grid */}
       <section className="projects-section">
         <div className="container">
           {loading && (

@@ -1,9 +1,7 @@
-/* src/pages/LandingPage.css */
 .landing {
   min-height: 100vh;
 }
 
-/* ── Hero ── */
 .hero {
   position: relative;
   padding: 6rem 2rem 5rem;
@@ -133,7 +131,6 @@
   border-bottom-color: var(--accent);
 }
 
-/* ── Projects grid ── */
 .projects-section {
   padding: 3rem 0 5rem;
 }
@@ -174,7 +171,6 @@
   gap: 1.5rem;
 }
 
-/* ── State boxes ── */
 .state-box {
   display: flex;
   flex-direction: column;
@@ -234,7 +230,7 @@
   color: var(--accent);
 }
 
-/* ── Responsive ── */
+
 @media (max-width: 640px) {
   .hero {
     padding: 4rem 1.5rem 3.5rem;

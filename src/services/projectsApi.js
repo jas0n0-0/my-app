@@ -1,5 +1,3 @@
-// src/services/projectsApi.js
-
 const BASE_URL = "http://localhost:3001/projects";
 
 export async function getProjects() {

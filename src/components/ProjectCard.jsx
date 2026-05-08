@@ -1,4 +1,3 @@
-// src/components/ProjectCard.jsx
 import { Link } from "react-router-dom";
 import "./ProjectCard.css";
 

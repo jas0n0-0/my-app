@@ -17,7 +17,7 @@
       "techStack": ["Next.js", "OpenAI", "Tailwind", "Vercel"],
       "githubUrl": "https://github.com",
       "liveUrl": "https://example.com",
-      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80",
+      "imageUrl": "https://content.pexels.com/aigc-bundle/images/1b5e0d6f-cbe3-4158-a73e-479865da04f9.jpg",
       "category": "AI/ML"
     },
     {
@@ -27,39 +27,9 @@
       "techStack": ["React", "D3.js", "OpenWeather API"],
       "githubUrl": "https://github.com",
       "liveUrl": "https://example.com",
-      "imageUrl": "https://images.unsplash.com/photo-1504608524841-42584120d693?w=600&q=80",
+      "imageUrl": "https://images.pexels.com/photos/13021192/pexels-photo-13021192.png",
       "category": "Frontend"
-    },
-    {
-      "id": "4",
-      "title": "Task Manager Pro",
-      "description": "A Kanban-style project management tool with drag-and-drop, team collaboration and analytics.",
-      "techStack": ["Vue.js", "Firebase", "Pinia"],
-      "githubUrl": "https://github.com",
-      "liveUrl": "https://example.com",
-      "imageUrl": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&q=80",
-      "category": "Full Stack"
-    },
-    {
-      "id": "5",
-      "title": "Crypto Portfolio Tracker",
-      "description": "Track your crypto investments in real time with price alerts, charts, and portfolio analytics.",
-      "techStack": ["React", "CoinGecko API", "Chart.js", "Redux"],
-      "githubUrl": "https://github.com",
-      "liveUrl": "https://example.com",
-      "imageUrl": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&q=80",
-      "category": "Frontend"
-    },
-    {
-      "id": "6",
-      "title": "Social Media Analytics",
-      "description": "Dashboard for tracking social engagement metrics across platforms with exportable reports.",
-      "techStack": ["React", "Python", "FastAPI", "PostgreSQL"],
-      "techstack": ["React", "Python", "FastAPI", "PostgreSQL"],
-      "githubUrl": "https://github.com",
-      "liveUrl": "https://example.com",
-      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
-      "category": "Full Stack"
     }
+    
   ]
 }

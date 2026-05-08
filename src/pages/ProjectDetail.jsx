@@ -1,4 +1,3 @@
-// src/pages/ProjectDetail.jsx
 import { useState, useEffect } from "react";
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { getProjectById, deleteProject } from "../services/projectsApi";

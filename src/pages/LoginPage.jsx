@@ -1,4 +1,3 @@
-// src/pages/LoginPage.jsx
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
@@ -17,7 +16,7 @@ export default function LoginPage() {
       await login();
       navigate("/add");
     } catch {
-      // error handled in context
+      
     }
   };
 

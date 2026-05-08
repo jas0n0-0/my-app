@@ -1,4 +1,3 @@
-// src/components/SearchBar.jsx
 import "./SearchBar.css";
 
 export default function SearchBar({ value, onChange, resultCount }) {

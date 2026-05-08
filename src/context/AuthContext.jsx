@@ -3,7 +3,7 @@ import { auth, onAuthStateChanged, logOut, signInWithGoogle } from "../services/
 
 const AuthContext = createContext(null);
 
- function AuthProvider({ children }) {
+function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
 
@@ -47,4 +47,4 @@ function useAuth() {
 
 
 export default AuthProvider;
-export default useAuth;
+export {useAuth};

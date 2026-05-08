@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo } from "react";
-import { getProjects } from "../services/projectsApi";
+import getProjects from "../services/projectsApi";
 import ProjectCard from "../components/ProjectCard";
 import SearchBar from "../components/SearchBar";
 import "./LandingPage.css";

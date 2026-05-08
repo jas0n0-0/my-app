@@ -42,7 +42,7 @@ async function deleteProject(id) {
 }
 
 export default getProjects;
-export default getProjectById;
-export default addProject;
-export default updateProject;
-export default deleteProject;
+export {getProjectById};
+export {addProject};
+export {updateProject};
+export {deleteProject};

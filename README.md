@@ -1,18 +1,34 @@
-# React + Vite
+# MY APP
+## Introduction
+I created an application which enables developers to post their projects.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Table of Contents
+## Installation
+```bash
+git clone git@github.com:jas0n0-0/my-app.git
+npm install
+```
+## Usage
+To run run the project
+```bash
+npm run dev
+```
+In another terminal run the server
+```bash
+ npx json-server --watch db.json --port 3001
+ ```
 
-Currently, two official plugins are available:
+## Contributing
+1. Fork the repository.
+2. Create a new branch: `git checkout -b feature-name`.
+3. Make your changes.
+4. Push your branch: `git push origin feature-name`.
+5. Create a pull request.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## License
+This project is licensed under the [MIT License](LICENSE).
 
-## React Compiler
-
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Tech Stack
+1. React
+2. JSON server
+3. Firebase
